@@ -19,12 +19,10 @@ If there is no cycle, the program should return null without modifying the linke
 
 ## Program:
 ```
-Developed by
-Developed by: Madhupriya R
-Register Number: 212224040177
+Developed by: GEETHU R
+Register Number: 212224040089
 
-
-java
+```java
 
 class Node {
     int data;
