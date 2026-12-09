@@ -16,8 +16,6 @@ To write a Java program that removes all nodes from a linked list whose value ma
 
 ## Program:
 ```
-Developed by
-
 Developed by: GEETHU R
 Register Number: 212224040089
 ```
