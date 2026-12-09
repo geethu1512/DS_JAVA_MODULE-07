@@ -63,6 +63,8 @@ public class LongestNestedSet {
 ## OUTPUT
 
 <img width="1288" height="307" alt="image" src="https://github.com/user-attachments/assets/6802453d-3509-4f2b-9757-403adf7bb30c" />
+
+
 ## RESULT
 The program successfully computes the longest length of the nested set s[k] for the given permutation array.
 
